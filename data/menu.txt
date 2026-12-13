@@ -1,0 +1,43 @@
+M01|Americano|Minuman|15000|18
+M02|Honey Americano|Minuman|22000|19
+M03|Cranberrycano|Minuman|21000|20
+M04|Orange Americano|Minuman|23000|20
+M05|Doremilk Coffee|Minuman|20000|20
+M06|Kopi Susu Aren|Minuman|23000|19
+M07|Kopi Susu Pandan|Minuman|23000|20
+M08|Hazelnut|Minuman|23000|20
+M09|Salted Caramel|Minuman|25000|20
+M10|Popcorn Coffee|Minuman|25000|20
+M11|Butterscotch|Minuman|25000|20
+M12|Matcha Latte|Minuman|25000|20
+M13|Strawberry Matcha|Minuman|27000|20
+M14|Red Velvet|Minuman|22000|20
+M15|Chocolate Creamy|Minuman|22000|20
+M16|Dark Chocolate|Minuman|22000|20
+M17|Korean Strawberry Milk|Minuman|23000|20
+M18|Strawberry Tea|Minuman|17000|20
+M19|Lychee Tea|Minuman|17000|20
+M20|Peach Tea|Minuman|16000|20
+M21|Lemon Tea|Minuman|16000|20
+M22|Es Kosong|Minuman|2000|20
+M23|Espresso Shot|Minuman|5000|20
+M24|Extra Syrup|Minuman|5000|20
+M25|Air Mineral|Minuman|5000|20
+M26|Chicken Bulgogi|Makanan|28000|15
+M27|Beef Bulgogi|Makanan|35000|20
+M28|Ayam Sambal Terasi|Makanan|25000|20
+M29|Ayam Saos Padang|Makanan|26000|20
+M30|Nugget Chicken Curry|Makanan|26000|18
+M31|Nasi Goreng Telur|Makanan|23000|20
+M32|Nasi Goreng Ayam|Makanan|27000|20
+M33|Indomie Goreng|Makanan|15000|20
+M34|Indomie Rebus|Makanan|15000|20
+M35|Nasi Putih|Makanan|5000|20
+M36|Telur|Makanan|5000|20
+M37|Roti Bakar Kaya|Snack|10000|20
+M38|Roti Bakar Richees|Snack|15000|20
+M39|Mantou|Snack|15000|20
+M40|Kentang Goreng|Snack|16000|20
+M41|Sosis Nugget|Snack|16000|20
+M42|Onion Ring|Snack|18000|20
+M43|Special Mix Platter|Snack|37000|20

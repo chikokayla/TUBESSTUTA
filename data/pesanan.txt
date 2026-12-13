@@ -1,0 +1,4 @@
+P01|Machiko|13|137000|Diproses
+P02|Kayla|13|74000|Pesanan Baru
+P03|Dwi|14|0|Selesai
+P04|Rianty|14|0|Dibatalkan

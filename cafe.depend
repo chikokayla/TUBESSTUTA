@@ -1,0 +1,45 @@
+# depslib dependency file v1.0
+1796450068 source:d:\telkomunivrsity-jakarta\stuta\tubes\cafe\mll.cpp
+	"mll.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<sstream>
+
+1796447196 d:\telkomunivrsity-jakarta\stuta\tubes\cafe\mll.h
+	<string>
+
+1796447165 source:d:\telkomunivrsity-jakarta\stuta\tubes\cafe\main.cpp
+	<iostream>
+	"mll.h"
+
+1797124687 source:d:\telkomunivrsity-jakarta\stuta\tubes\cafenoloop\main.cpp
+	<iostream>
+	"mll.h"
+
+1797124687 d:\telkomunivrsity-jakarta\stuta\tubes\cafenoloop\mll.h
+	<string>
+
+1797124687 source:d:\telkomunivrsity-jakarta\stuta\tubes\cafenoloop\mll.cpp
+	"mll.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<sstream>
+	<cstdlib>
+
+1797152549 source:d:\telkomunivrsity-jakarta\stuta\tubes\cafe_80persen\cafe\main.cpp
+	<iostream>
+	"mll.h"
+
+1797152549 d:\telkomunivrsity-jakarta\stuta\tubes\cafe_80persen\cafe\mll.h
+	<string>
+
+1797152549 source:d:\telkomunivrsity-jakarta\stuta\tubes\cafe_80persen\cafe\mll.cpp
+	"mll.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<sstream>
+	<cstdlib>
+
