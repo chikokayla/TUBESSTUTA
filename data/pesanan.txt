@@ -1,4 +1,8 @@
 P01|Machiko|13|137000|Diproses
 P02|Kayla|13|74000|Pesanan Baru
-P03|Dwi|14|0|Selesai
+P03|Dwi|14|43000|Selesai
 P04|Rianty|14|0|Dibatalkan
+P05|Nanda|15|42000|Pesanan Baru
+P06|Ashley|15|53000|Diproses
+P07|Kei|16|62000|Selesai
+P08|Raka|16|52000|Diproses

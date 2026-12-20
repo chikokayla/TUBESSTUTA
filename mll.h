@@ -76,6 +76,14 @@ void showAllParentWithChild();
 void showAllChildWithParent();
 void showParentFromChild();
 
+// Count
+void countRelationPerParent();
+void countRelationOfChild();
+void countChildWithoutRelation();
+
+// Edit
+void editRelation();
+
 // Helper input (mencegah program looping saat input bukan angka)
 bool bacaInt(int &nilai);
 bool bacaFloat(float &nilai);
@@ -85,6 +93,8 @@ float inputFloat(const string &label);
 // Helper
 bool parentHasChild(Pesanan* parent, Menu* child);
 void updateTotal(Pesanan* parent);
+int countRelation(Pesanan* parent);
+bool childHasRelation(Menu* child);
 void showParentData(Pesanan* parent);
 void showChildData(Menu* child);
 

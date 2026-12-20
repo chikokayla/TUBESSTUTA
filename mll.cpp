@@ -240,6 +240,29 @@ void updateTotal(Pesanan* parent) {
     }
     parent->totalPembayaran = total;
 }
+int countRelation(Pesanan* parent) {
+    int total = 0;
+    Relasi* current = parent->firstRelasi;
+    while (current != nullptr) {
+        total++;
+        current = current->next;
+    }
+    return total;
+}
+bool childHasRelation(Menu* child) {
+    Pesanan* p = firstPesanan;
+    while (p != nullptr) {
+        Relasi* r = p->firstRelasi;
+        while (r != nullptr) {
+            if (r->child == child) {
+                return true;
+            }
+            r = r->next;
+        }
+        p = p->next;
+    }
+    return false;
+}
 Pesanan* findParent(string id) {
     Pesanan* current = firstPesanan;
     while (current != nullptr) {
@@ -712,4 +735,103 @@ void showParentFromChild() {
     if (!ditemukan) {
         cout << "Belum ada pesanan yang menggunakan menu ini.\n";
     }
+}
+void countRelationPerParent() {
+    Pesanan* p = firstPesanan;
+    if (p == nullptr) {
+        cout << "List pesanan masih kosong!\n";
+        return;
+    }
+    while (p != nullptr) {
+        cout << "\nID Pesanan   : " << p->idPesanan;
+        cout << "\nPelanggan    : " << p->namaPelanggan;
+        cout << "\nJumlah Relasi: " << countRelation(p);
+        cout << "\n-----------------------------\n";
+        p = p->next;
+    }
+}
+void countRelationOfChild() {
+    string id;
+    cout << "\nID Menu: ";
+    cin >> id;
+    Menu* c = findChild(id);
+    if (c == nullptr) {
+        cout << "Data menu tidak ditemukan!\n";
+        return;
+    }
+    int total = 0;
+    Pesanan* p = firstPesanan;
+    while (p != nullptr) {
+        Relasi* r = p->firstRelasi;
+        while (r != nullptr) {
+            if (r->child == c) {
+                total++;
+            }
+            r = r->next;
+        }
+        p = p->next;
+    }
+    cout << "Nama Menu     : " << c->namaMenu << endl;
+    cout << "Jumlah Relasi : " << total << endl;
+}
+void countChildWithoutRelation() {
+    int total = 0;
+    Menu* c = firstMenu;
+    while (c != nullptr) {
+        if (!childHasRelation(c)) {
+            total++;
+            cout << "- " << c->idMenu << " | " << c->namaMenu << endl;
+        }
+        c = c->next;
+    }
+    cout << "\nJumlah menu tanpa relasi: " << total << endl;
+}
+void editRelation() {
+    string idPesanan, idDetail, idMenuBaru;
+    cout << "\nID Pesanan: ";
+    cin >> idPesanan;
+    Pesanan* p = findParent(idPesanan);
+    if (p == nullptr) {
+        cout << "Data pesanan tidak ditemukan!\n";
+        return;
+    }
+    cout << "ID Detail: ";
+    cin >> idDetail;
+    Relasi* r = p->firstRelasi;
+    while (r != nullptr && r->idDetail != idDetail) {
+        r = r->next;
+    }
+    if (r == nullptr) {
+        cout << "Relasi tidak ditemukan pada pesanan tersebut!\n";
+        return;
+    }
+    cout << "ID Menu Baru: ";
+    cin >> idMenuBaru;
+    Menu* menuBaru = findChild(idMenuBaru);
+    if (menuBaru == nullptr) {
+        cout << "Menu baru tidak ditemukan!\n";
+        return;
+    }
+    Menu* menuLama = r->child;
+    if (menuLama == menuBaru) {
+        cout << "Menu tersebut sudah digunakan pada relasi ini!\n";
+        return;
+    }
+    if (parentHasChild(p, menuBaru)) {
+        cout << "Menu tersebut sudah ada pada detail lain di pesanan ini!\n";
+        return;
+    }
+    if (menuBaru->stokMenu < r->jumlahPesanan) {
+        cout << "Stok menu baru tidak mencukupi!\n";
+        return;
+    }
+    menuLama->stokMenu += r->jumlahPesanan;
+    menuBaru->stokMenu -= r->jumlahPesanan;
+    r->child = menuBaru;
+    r->hargaSaatTransaksi = menuBaru->hargaMenu;
+    r->subtotal = r->jumlahPesanan * r->hargaSaatTransaksi;
+    updateTotal(p);
+    cout << "Relasi berhasil diperbarui!\n";
+    cout << "Menu baru: " << menuBaru->namaMenu << endl;
+    saveData();
 }

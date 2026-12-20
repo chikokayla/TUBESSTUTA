@@ -11,6 +11,7 @@ void menuPesanan() {
         cout << "3. Mencari Pesanan" << endl;
         cout << "4. Menampilkan Semua Pesanan" << endl;
         cout << "5. Menampilkan Semua Pesanan beserta Menunya" << endl;
+        cout << "6. Menghitung Detail pada Setiap Pesanan" << endl;
         cout << "0. Kembali ke Menu Utama" << endl;
         pilihan = inputInt("Pilih menu: ");
 
@@ -20,6 +21,7 @@ void menuPesanan() {
             case 3: findParentMenu(); break;
             case 4: showAllParent(); break;
             case 5: showAllParentWithChild(); break;
+            case 6: countRelationPerParent(); break;
             case 0: break;
             default: cout << "Pilihan tidak valid!\n";
         }
@@ -35,6 +37,8 @@ void menuMenu() {
         cout << "3. Menghapus Menu" << endl;
         cout << "4. Mencari Menu" << endl;
         cout << "5. Menampilkan Menu beserta Pesanannya" << endl;
+        cout << "6. Menghitung Jumlah Pesanan pada Menu Tertentu" << endl;
+        cout << "7. Menghitung Menu yang Belum Dipesan" << endl;
         cout << "0. Kembali ke Menu Utama" << endl;
         pilihan = inputInt("Pilih menu: ");
 
@@ -44,6 +48,8 @@ void menuMenu() {
             case 3: deleteChild(); break;
             case 4: findChildMenu(); break;
             case 5: showAllChildWithParent(); break;
+            case 6: countRelationOfChild(); break;
+            case 7: countChildWithoutRelation(); break;
             case 0: break;
             default: cout << "Pilihan tidak valid!\n";
         }
@@ -59,6 +65,7 @@ void menuDetailPesanan() {
         cout << "3. Mencari Detail Pesanan" << endl;
         cout << "4. Menampilkan Menu dari Pesanan Tertentu" << endl;
         cout << "5. Menampilkan Pesanan dari Menu Tertentu" << endl;
+        cout << "6. Mengubah Detail Pesanan / Mengganti Menu" << endl;
         cout << "0. Kembali ke Menu Utama" << endl;
         pilihan = inputInt("Pilih menu: ");
 
@@ -68,6 +75,7 @@ void menuDetailPesanan() {
             case 3: findRelationMenu(); break;
             case 4: showChildFromParent(); break;
             case 5: showParentFromChild(); break;
+            case 6: editRelation(); break;
             case 0: break;
             default: cout << "Pilihan tidak valid!\n";
         }
