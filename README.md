@@ -23,6 +23,10 @@ Dosen pengampu: Hesmi Aria Yanti, S.Kom., M.Kom.
 Asisten pembimbing: Riyandi Heri Pitono
 Program Studi S1 Teknologi Informasi, Fakultas Informatika, Telkom University
 
+## Desain
+
+Desain UI project: [Google Stitch](https://stitch.google.com/projects/170456312173333453)
+
 ## Struktur
 
 - `main.cpp`, `mll.cpp`, `mll.h` - kode program
